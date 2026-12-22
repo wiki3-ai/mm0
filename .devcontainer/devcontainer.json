@@ -16,6 +16,7 @@
     }
   },
   "remoteUser": "vscode",
+  "postCreateCommand": "cargo build --release --manifest-path ${containerWorkspaceFolder}/mm0-rs/Cargo.toml && ln -sf ${containerWorkspaceFolder}/mm0-rs/target/release/mm0-rs /usr/local/cargo/bin/mm0-rs",
   "customizations": {
     "vscode": {
       "extensions": [
